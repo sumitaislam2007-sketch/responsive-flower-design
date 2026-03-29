@@ -1,0 +1,38 @@
+/* mixed style */
+.border{
+    border: 2px solid green;
+}
+.margin-tb{
+    margin: 24px 0px;
+}
+.btn-primary{
+    color: #FFFFFF;
+    background-color: #E55473;
+    border: none;
+    border-radius: 8px;
+    padding: 20px 40px;
+}
+.dark1{
+    color: #272727;
+}
+.dark2{
+    color: rgba(39, 39, 39, 0.8);
+}
+/* banner style */
+.banner{
+    background-color: rgba(229, 84, 115, 0.1);
+    display: flex;
+    padding: 0px 240px ;
+    gap: 97px;
+}
+.banner-content{
+    margin: 100px 0px 90px 0px;
+}
+.banner-title{
+    font-size: 40px;
+    font-weight: 800;
+}
+.banner-img img{
+    height: 500px;
+    margin: 50px 0px 0px;
+}
